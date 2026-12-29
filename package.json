@@ -1,0 +1,1 @@
+{"name":"knife-city","private":true,"type":"module","dependencies":{"ws":"^8.18.0","ioredis":"^5.4.0"}}
